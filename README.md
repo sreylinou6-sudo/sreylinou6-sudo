@@ -1,8 +1,8 @@
 <div align="center">
 
-# សួស្តី! ខ្ញុំឈ្មោះ Lin (លីនអាថ៍ / linart) 👋
+# Hi there! I'm Lin (linart) 👋
 
-### អ្នកអភិវឌ្ឍន៍កម្មវិធីពេញលេញ (Full-Stack Developer) & អ្នករចនា UX/UI មកពីខេត្តសៀមរាប ប្រទេសកម្ពុជា 🇰🇭
+### Full-Stack Developer & UX/UI Designer from Siem Reap, Cambodia 🇰🇭
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--linart.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-linart.vercel.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-sreylinou6@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreylinou6@gmail.com)
@@ -12,22 +12,23 @@
 
 ---
 
-## 👨‍💻 អំពីខ្ញុំ (About Me)
+## 👨‍💻 About Me
 
-សួស្តី! ខ្ញុំគឺ **Lin (linart)** ជានិស្សិតផ្នែកបច្ចេកវិទ្យាព័ត៌មាន និងវិស្វកម្មកម្មវិធី (Information Technology & Software Engineering) នៅប្រទេសកម្ពុជា។ ខ្ញុំមានចំណង់ចំណូលចិត្តយ៉ាងខ្លាំងក្នុងការបង្កើតគេហទំព័រ ប្រព័ន្ធគ្រប់គ្រងអាជីវកម្ម កម្មវិធីទូរស័ព្ទ និងការរចនាផ្ទៃប្រើប្រាស់ (UX/UI Design) ដែលមានភាពទំនើប ងាយស្រួលប្រើប្រាស់ និងគាំទ្រភាសាខ្មែរ-អង់គ្លេស។
+Hi! I'm **Lin (linart)**, a student of Information Technology & Software Engineering in Cambodia. I'm passionate about building modern, easy-to-use websites, business management systems, mobile apps, and UX/UI designs, with support for both Khmer and English.
 
-- 🔭 **បច្ចុប្បន្នកំពុងអភិវឌ្ឍ៖** គម្រោងស្រាវជ្រាវ **AI-Based Skill-Gap Analysis and Prediction System**, កម្មវិធីទូរស័ព្ទឆ្លងប្រព័ន្ធប្រតិបត្តិការជាមួយ **Flutter & Dart** និងប្រព័ន្ធ **REST API** ជាមួយ **Spring Boot**។
-- 🌱 **កំពុងសិក្សាបន្ថែម៖** ស្ថាបត្យកម្ម Full-Stack កម្រិតខ្ពស់, បញ្ញាសិប្បនិម្មិត (AI), IoT និងការអភិវឌ្ឍកម្មវិធី Mobile។
-- 💡 **គោលដៅអាជីព៖** ក្លាយជា Software Engineer និង Full-Stack Developer អាជីព ដែលបង្កើតដំណោះស្រាយឌីជីថលប្រកបដោយគុណភាព។
-- 📍 **ទីតាំង៖** ខេត្តសៀមរាប ប្រទេសកម្ពុជា (Siem Reap, Cambodia)
-- 📫 **ទំនាក់ទំនងការងារ៖** [sreylinou6@gmail.com](mailto:sreylinou6@gmail.com)
-- 🌐 **គេហទំព័រផ្ទាល់ខ្លួន៖** [https://portfolio-linart.vercel.app/](https://portfolio-linart.vercel.app/)
+- 🔭 **Currently building:** the research project **AI-Based Skill-Gap Analysis and Prediction System**, a cross-platform mobile app with **Flutter & Dart**, and a **REST API** with **Spring Boot**.
+- 🌱 **Currently learning:** advanced full-stack architecture, artificial intelligence (AI), IoT, and mobile development.
+- 💡 **Career goal:** to become a professional Software Engineer and Full-Stack Developer who delivers high-quality digital solutions.
+- 📍 **Location:** Siem Reap, Cambodia
+- 📫 **Contact for work:** [sreylinou6@gmail.com](mailto:sreylinou6@gmail.com)
+- 🌐 **Personal website:** [portfolio-linart.vercel.app](https://portfolio-linart.vercel.app/)
 
 ---
 
-## 🛠️ ជំនាញ និងបច្ចេកវិទ្យា (Tech Stack & Tools)
+## 🛠️ Tech Stack & Tools
 
 ### 🎨 Frontend & UI/UX Design
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -40,6 +41,7 @@
 ![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 
 ### ⚙️ Backend & Mobile Development
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -52,7 +54,8 @@
 ![Android](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-### 🗄️ ប្រព័ន្ធទិន្នន័យ និងឧបករណ៍ផ្សេងៗ (Databases & DevOps)
+### 🗄️ Databases & DevOps
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
@@ -66,20 +69,20 @@
 
 ---
 
-## 🚀 គម្រោងសំខាន់ៗ (Featured Projects)
+## 🚀 Featured Projects
 
-| ឈ្មោះគម្រោង | ការពិពណ៌នា (Description) | បច្ចេកវិទ្យា (Tech Stack) |
+| Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **Smart Tourism Website & Admin** | គេហទំព័រទេសចរណ៍ឆ្លាតវៃ និងផ្ទាំងគ្រប់គ្រង គាំទ្រពីរភាសា (ខ្មែរ/អង់គ្លេស) មានមុខងារស្វែងរកទីតាំង និងប្តូរពណ៌ Dark/Light Mode | `React.js`, `Custom CSS`, `Vercel` |
-| **Cyber Cafe Management & POS** | ប្រព័ន្ធគ្រប់គ្រងហាងអ៊ីនធឺណិត និងកុម្ម៉ង់អាហារ រួមមានផ្ទាំង Admin, POS និងផ្ទាំងកុម្ម៉ង់សម្រាប់អតិថិជន | `Laravel REST API`, `React.js`, `MySQL` |
-| **Clothing Store E-Commerce** | គេហទំព័រលក់សម្លៀកបំពាក់អនឡាញពេញលេញ មានប្រព័ន្ធគណនី កន្ត្រកទំនិញ និងផ្ទាំងគ្រប់គ្រងទំនិញ | `React.js`, `Node.js`, `Express`, `MongoDB` |
-| **Task API & Task App** | ប្រព័ន្ធគ្រប់គ្រងការងារប្រចាំថ្ងៃ និង RESTful API សម្រាប់គ្រប់គ្រងទិន្នន័យអ្នកប្រើប្រាស់ | `Node.js` / `Spring Boot`, `REST API` |
-| **Coffee & Restaurant Ordering** | ប្រព័ន្ធកុម្ម៉ង់កាហ្វេ និងអាហារ ភ្ជាប់ជាមួយប្រព័ន្ធជូនដំណឹងតាម Telegram Bot ដោយស្វ័យប្រវត្តិ | `PHP`, `Laravel`, `MySQL`, `Telegram API` |
-| **Attendance & School CMS** | ប្រព័ន្ធគ្រប់គ្រងវត្តមានសិស្ស គ្រូបង្រៀន និងប្រព័ន្ធគ្រប់គ្រងមាតិកា (MVC Architecture) | `PHP MVC`, `MySQL`, `Bootstrap 5` |
+| **Smart Tourism Website & Admin** | A smart tourism website with an admin dashboard. Bilingual (Khmer/English), with location search and Dark/Light mode. | `React.js`, `Custom CSS`, `Vercel` |
+| **Cyber Cafe Management & POS** | A management system for internet cafes with food ordering, including an Admin panel, POS, and a customer ordering screen. | `Laravel REST API`, `React.js`, `MySQL` |
+| **Clothing Store E-Commerce** | A full online clothing store with user accounts, a shopping cart, and a product management dashboard. | `React.js`, `Node.js`, `Express`, `MongoDB` |
+| **Task API & Task App** | A daily task management system with a RESTful API for managing user data. | `Node.js` / `Spring Boot`, `REST API` |
+| **Coffee & Restaurant Ordering** | A coffee and food ordering system with automatic notifications through a Telegram Bot. | `PHP`, `Laravel`, `MySQL`, `Telegram API` |
+| **Attendance & School CMS** | A system for managing student and teacher attendance, plus a content management system (MVC architecture). | `PHP MVC`, `MySQL`, `Bootstrap 5` |
 
 ---
 
-## 📊 ស្ថិតិ GitHub (GitHub Analytics)
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -94,14 +97,14 @@
 
 ---
 
-## 🤝 ទំនាក់ទំនង (Connect With Me)
+## 🤝 Connect With Me
 
 <div align="center">
 
-ប្រសិនបើអ្នកចង់សហការលើគម្រោង ឬមានសំណួរផ្សេងៗ សូមទាក់ទងមកខ្ញុំតាមរយៈ៖
+If you'd like to collaborate on a project or have any questions, feel free to reach out:
 
 🌐 **Portfolio:** [portfolio-linart.vercel.app](https://portfolio-linart.vercel.app/) • 📧 **Email:** [sreylinou6@gmail.com](mailto:sreylinou6@gmail.com)
 
-*"កូដដ៏ល្អ គឺជាកូដដែលដោះស្រាយបញ្ហាពិតប្រាកដ និងផ្តល់ភាពងាយស្រួលដល់អ្នកប្រើប្រាស់។"*
+*"Good code is code that solves real problems and makes life easier for its users."*
 
 </div>
