@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Lin%20(linart)&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%26%20UX%2FUI%20Designer&descSize=20&descAlignY=58" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:06B6D4&height=220&section=header&text=linart&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20and%20UX%2FUI%20Designer&descSize=20&descAlignY=60" width="100%" alt="Lin linart - Full-Stack Developer and UX/UI Designer" />
 
-<a href="https://github.com/sreylinou6-sudo">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3200&pause=900&color=8B5CF6&center=true&vCenter=true&width=640&height=50&lines=Building+modern+web+%26+mobile+experiences;Designing+clean%2C+user-friendly+interfaces;Khmer+%F0%9F%87%B0%F0%9F%87%AD+%2B+English+%E2%80%94+bilingual+products;Student+of+IT+%26+Software+Engineering" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=true&width=800&height=50&lines=Building+modern+web+and+mobile+apps;Designing+clean+and+friendly+interfaces;Khmer+and+English+bilingual+products;IT+and+Software+Engineering+student" alt="Typing animation" />
 
 <br/>
 
@@ -19,9 +17,9 @@
 
 ## ✨ About Me
 
-I'm ** linart **, an Information Technology & Software Engineering student who loves building modern, easy-to-use websites, business management systems, mobile apps, and UX/UI designs, all with **Khmer and English** support.
+Hi! I'm **Ou Sreylin**, also known as **linart**. I study Information Technology and Software Engineering, and I love building modern, easy-to-use websites, business management systems, mobile apps, and UX/UI designs, all with **Khmer and English** support.
 
-| | |
+| Topic | Details |
 | :-- | :-- |
 | 🔭 **Building** | **AI-Based Skill-Gap Analysis and Prediction System** (research), a cross-platform app with **Flutter & Dart**, and a **REST API** with **Spring Boot** |
 | 🌱 **Learning** | Advanced full-stack architecture, AI, IoT, and mobile development |
@@ -41,7 +39,7 @@ I'm ** linart **, an Information Technology & Software Engineering student who l
 
 **⚙️ Backend & Mobile**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,java,spring,py,fastapi,flutter,dart,androidstudio&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,java,spring,py,fastapi,flutter,dart,androidstudio&theme=dark" alt="Backend" />
 
 **🗄️ Databases & DevOps**
 
